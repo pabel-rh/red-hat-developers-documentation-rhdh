@@ -4,13 +4,13 @@
   "sources": {
     "supported": {
       "image": "quay.io/rhdh/plugin-catalog-index:next",
-      "digest": "sha256:ea4f0a2284fbbf247c2583084f2ff6d4a8411f210c90d17a064c6f122014bd34",
+      "digest": "sha256:112167e4ac8969c15881dca0085df19f14e4d2b9f177a3461901dda19afb0b8d",
       "rhdhVersion": "2.2.0",
-      "backstageVersion": "1.54.9"
+      "backstageVersion": "1.57.1"
     },
     "community": {
       "image": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:next",
-      "digest": "sha256:d4f4ba32b7c4fbca9107eadcc32390e27079283d79eee6e2a43cf5850e17371f",
+      "digest": "sha256:1b099aa16ee0168f2ad6242f8da46697c3be76819ad2d10f99265e9a66ef3bfb",
       "rhdhVersion": "2.2",
       "backstageVersion": "1.54.9"
     }
