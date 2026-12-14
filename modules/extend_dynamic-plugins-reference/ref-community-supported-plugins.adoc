@@ -24,7 +24,7 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*3Scale*
 |3.17.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-3scale-backend@sha256:d85eba7761a740564b30a2ddb5c728e3defdef77ae2604d41279e88667b0082d`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-3scale-backend@sha256:f49bfe2feebb2d497ee652cbd93dea30fac0d1cf44bd7361b99658bab0198d4e`
 
 `THREESCALE_ACCESS_TOKEN`
 
@@ -34,7 +34,7 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*ACR*
 |1.28.1
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-acr@sha256:244d26a8290a55d6446ee13fea4ca691d1c345dce530e05621a2a9664d01fa51`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-acr@sha256:f4cf3da402151d336828c7f09e60b254fa2e5faeabec17c82c7dcc9b47fbc28a`
 
 |bs_1.54.9__1.28.1
 
@@ -58,13 +58,13 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*ArgoCD*
 |3.1.3
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd@sha256:c136ee4ec3b0980b1d160268f0104e04078cf2f7243921c58e8b50e2c4192a16`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd@sha256:a8e2210d1b3370ad4871a8fe57af2d5237e226b0b17f6226295300b61eae2dfe`
 
 |bs_1.54.9__3.1.3
 
 |*ArgoCD Backend*
 |1.7.2
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd-backend@sha256:6e8219eb07073d81947bb2eaf340ade525fee06bb0587008644aef8d81a7e3cf`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd-backend@sha256:bc0fc260fb0013d97505952e79c8ce44cb35358154327c71f9dfa0004818be15`
 
 `ARGOCD_AUTH_TOKEN`
 
@@ -78,7 +78,7 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Azure DevOps Backend*
 |0.32.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-azure-devops-backend@sha256:41681523d3f4a36800afcb59c0c9f9099b1b3fdee994cab54a0b95913e760b4e`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-azure-devops-backend@sha256:c54985a39fdb4119a4fb058b333916178c0ef48e7a11e692371831404ee66cd9`
 
 `AZURE_HOST`
 
@@ -90,13 +90,13 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Azure DevOps Frontend*
 |0.34.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-azure-devops@sha256:63f9ca0bae56a570e422a2bd974ee056daf2c5a9f8e21c576cda005949f67014`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-azure-devops@sha256:57ebba76b64365704c9332aacde7a41ba715fa1680afd111ad6aa779d40aa9d0`
 
 |bs_1.54.9__0.34.0
 
 |*Catalog Backend Module Bitbucket Cloud*
 |0.5.14
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-cloud@sha256:8e47e4b9209ac5830f84a1abd878f7737f642a95648067b99e3bbdc2782515f2`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-cloud@sha256:ea9f565b442c1b28a3dc831ff5cd2399aa7c07f1dfe5ee8c31d424bc5b92a8d9`
 
 `BITBUCKET_WORKSPACE`
 
@@ -104,7 +104,7 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Catalog Backend Module Bitbucket Server*
 |0.5.14
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-server@sha256:c016659f85f19620858915be60703e8124220356ad21ee3d1ecca50a9fec9f67`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-server@sha256:52264d4c0da29b21f48e887a07b230b5e73af2c2e1ac9290a1c07d0144f397a0`
 
 `BITBUCKET_HOST`
 
@@ -112,49 +112,49 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Datadog*
 |2.8.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-datadog@sha256:4598610332c80f5226cd278782b4ee9d6fe24e92d389e3d6b1dfab697b670cc9`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-datadog@sha256:e4ee0e3e96a618035f7c1c5bb3d4abcbc621045140c2958a5af572e1d5060dc2`
 
 |bs_1.54.9__2.8.0
 
 |*Dynatrace*
 |10.23.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace@sha256:9af29e72c371f0dc60d8f7357bd015c3f346fc161b812d1c40511483af99fc09`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace@sha256:884fe67891d35148d10e6d1cca4b1c46ac179b072126c83b4700c91f4f650095`
 
 |bs_1.54.9__10.23.0
 
 |*GitHub Actions*
 |1.4.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-actions@sha256:1b8abe2f141142c7700f5be177a5eabb135f9383bd240afab23c315ab5fb466e`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-actions@sha256:5a98304cde112d69113bf9daa297b958c15429d263cd9583f1492de82020f091`
 
 |bs_1.54.9__1.4.0
 
 |*GitHub Insights*
 |3.6.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-insights@sha256:19e3011f964c720b726c9ca09ee6b64f3727ca1921c0ca4cb9f0811b5aed1dba`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-insights@sha256:d23946114bdd4e7bc2985e737590a4c982c2080765e33273591c82e6b2402ae8`
 
 |bs_1.54.9__3.6.0
 
 |*GitHub Issues*
 |1.4.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-issues@sha256:a4b2bfaa856ae241d52ea0be5c8e0c94f2c920c7ba46a1deda3821d6628f842a`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-issues@sha256:6dfc289545b2ae6653c3ed15d98586ff01b666266d611ea43a726c366b798dfc`
 
 |bs_1.54.9__1.4.0
 
 |*GitHub Pull Requests*
 |3.9.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests@sha256:ff5b1dc8260274de53334a8e6256b484dba170a9690f887b2aee3d6c1d2424bc`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests@sha256:c0beabb3b590363489dcdac64fba1dabe1cd428c51997982492aec22fd49078f`
 
 |bs_1.54.9__3.9.0
 
 |*JFrog Artifactory*
 |2.0.3
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory@sha256:0511b4ee982c84e616169494ebc06ac35a0fc04fec4be6b00ed72a340389af30`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory@sha256:7490bbcbb60a937bce7d679fa27e338c55dc5741718f6f7c61b6a248d0896346`
 
 |bs_1.54.9__2.0.3
 
 |*Jenkins Backend*
 |0.31.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jenkins-backend@sha256:e0b28b6fde5f9abf980c43e1e5420dbdbaefb7fdcfe529b0e8584f319c36e1da`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jenkins-backend@sha256:33c6799497924ad7e6c91eb09d4857e9f17445749bf445a128b8aee48d0ed0dc`
 
 `JENKINS_TOKEN`
 
@@ -166,25 +166,25 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Jenkins Frontend*
 |0.34.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jenkins@sha256:8c1e4d113dd61ed6de824002ffcc0e4046d0912e7dbc156b54e9243bb981fd72`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jenkins@sha256:6a9e7794a756850f9414c477886f2f1ecfcf4ed8f5369a4bd216d88cb14e958d`
 
 |bs_1.54.9__0.34.0
 
 |*Lighthouse*
 |0.26.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse@sha256:65a6f4b2c91cfa735b167d89462b321a2b641c2e4b6df18838ce7b47564c915c`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse@sha256:51cc48fea2eb5647907904b946fc3274ac9d7df087cd9f1770ac526abc5bee83`
 
 |bs_1.54.9__0.26.0
 
 |*Nexus Repository Manager*
 |1.27.4
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager@sha256:94364a9b1eb0251b2215c7cfb562b8a05d26fff00467d997225e98ba277268d8`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager@sha256:d0b6a4c8b4b0b7e1afc62b5c2a8a88c94d0f558c09606f17223932d64f91d254`
 
 |bs_1.54.9__1.27.4
 
 |*PagerDuty Backend*
 |0.14.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend@sha256:a8ff5d2d1eb629bd33ecd51c8069340208cdf29e389e0e1256f656053b817b6f`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend@sha256:2a4571ff952fcb2d816bd4aab4f58e201d93e834e08508faedd7327db7ec7872`
 
 `PAGERDUTY_API_BASE`
 
@@ -197,26 +197,26 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 |bs_1.54.9__0.14.0
 
 |*PagerDuty Frontend*
-|0.21.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin@sha256:1bc989106fcc1d4494c868c69d82307f6ef7861a9b685bccf6cb6a003fb7bf3a`
+|0.21.1
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin@sha256:594b6f3fe8a85610e00ddf8419570c2586d41a1ac75694f1987734a3c9ea9a2d`
 
-|bs_1.54.9__0.21.0
+|bs_1.54.9__0.21.1
 
 |*Quay*
 |1.38.3
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay@sha256:291b35f4fbec6a10edb8e7ffc40722ed87256fc541560d67678acb1af87d8885`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay@sha256:35d6fc14b50447abddec0a036924e4262c9f4a6430c81a272de9ebcdb6632caf`
 
 |bs_1.54.9__1.38.3
 
 |*Quay Backend*
 |1.18.1
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend@sha256:f793bf02f074135f0d42e811dbbee373b0205fae3125f779bc459ffc43e5bb47`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend@sha256:3d5ebbbeeca658f4704390e97208602d668d8648d7910b139be9564fb4b2add2`
 
 |bs_1.54.9__1.18.1
 
 |*Roadie ArgoCD Backend*
 |4.9.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-argo-cd-backend@sha256:f5c0b4833b5df0a25a3afbfe8a1d8db42618b355ebcd1d73d6526c8e375d30da`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-argo-cd-backend@sha256:89bd11bd0a769abefa9d93e8dd4762b1bca7bb315d88453d21638c901c1702f8`
 
 `ARGOCD_AUTH_TOKEN`
 
@@ -230,7 +230,7 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Scaffolder Backend ArgoCD*
 |1.9.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd@sha256:3150ba75c26e9c913b5e25133ec08af15a8a98925e2551225b34b6cb535c15f9`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd@sha256:19e1b11e578323f3227704580cab9fb356b58e496b46cc8510b5daca8062dc5b`
 
 `ARGOCD_AUTH_TOKEN`
 
@@ -244,37 +244,37 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Scaffolder Backend Module Azure*
 |0.2.25
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-azure@sha256:e565a87e732ce2466b9a8ca0b6d94e7be656f334fc45c99f638a7a4c28538e4b`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-azure@sha256:eec9aac68cbde57c84b906c546e77e93e4b7154319a0caf0acc56d8a389fd584`
 
 |bs_1.54.9__0.2.25
 
 |*Scaffolder Backend Module Bitbucket Cloud*
 |0.3.10
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-cloud@sha256:ee347aec2f6b022a7ff43d377d7e716b34fcda36a2b78a49b230b64e90279b0f`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-cloud@sha256:3f881809656d33d0097c7a32dcfe613bf6301598c77268151a8b56435fa13d45`
 
 |bs_1.54.9__0.3.10
 
 |*Scaffolder Backend Module Bitbucket Server*
 |0.2.25
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-server@sha256:1986e9c6e10064c3b95138a73162f242bcd10f044d2cf354e62ffa024173598b`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-server@sha256:d281a86e839b485985522c473918a05e9deee6c2abcbc4982fe2f0df5e6d49ee`
 
 |bs_1.54.9__0.2.25
 
 |*Scaffolder Backend Module Gerrit*
 |0.2.24
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-gerrit@sha256:eb4298ecb982cb5808b946152a5c98494ce359d651378b3bb98ed5f0481b9c18`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-gerrit@sha256:57a31e3c312aec590e332b167697a19e96ffbe34c6bce583c874ac259f2a704d`
 
 |bs_1.54.9__0.2.24
 
 |*Scaffolder Backend Module Quay*
 |2.22.1
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay@sha256:c905d41a6d5c02cf2476e429521602a11a099c3d8ab40cb10fea6ffc22daac1e`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay@sha256:973c8cfaa08801142a08756b4cdd914096060001a29fdd8edc1847f6d2a52860`
 
 |bs_1.54.9__2.22.1
 
 |*Scaffolder Backend Module ServiceNow*
 |2.17.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-servicenow@sha256:edbae6d5b07a476a3f0bec37c58da26a7d3cb0ddab2356d59ae85214b7dec513`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-servicenow@sha256:57085b54dc29347a698d548c1b6783c994d6943602e63fc2ae421967f9cbaae4`
 
 `SERVICENOW_BASE_URL`
 
@@ -286,19 +286,19 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*Scaffolder Backend Module SonarQube*
 |2.17.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-sonarqube@sha256:730acf618edaeb1cf791682d825084e4f504f6e12d5e04d09b43a6e19defccb2`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-sonarqube@sha256:fce0b2d0c45305b3fe7a0c1e0bf42e724bbcd4255be29aefd3f3e5f66e13af78`
 
 |bs_1.54.9__2.17.0
 
 |*Scaffolder Backend Module Utils*
 |4.2.1
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils@sha256:fc9147ad87fd6afd47d7319b02eb3ce21b34efdf5fd77f81b164a29d8fa11f8a`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils@sha256:3bd439c7f2509ff1fddd1ddef553d55ea345053caa698066664338f82e0beb73`
 
 |bs_1.54.9__4.2.1
 
 |*SonarQube Backend*
 |1.3.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube-backend@sha256:5fb23bc9f7aa6b7de0fd14264d51d5a7c7def3e1e9cde5fbc30aba0dc866a9fe`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube-backend@sha256:577a68aeb4bf08a572bea984882031cfb63d2ac7bc82b8c35ce1a9d99c4d1a89`
 
 `SONARQUBE_TOKEN`
 
@@ -308,13 +308,13 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 
 |*SonarQube Frontend*
 |1.3.0
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube@sha256:b5024f1192278a6dd36e2dba8b2c5204afbe360eb43126cbe9cffb2aa228e437`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube@sha256:e2dce54ffed3ca8471984ca1af5524e91fb2c65d26218746eebac6d2ad93e5be`
 
 |bs_1.54.9__1.3.0
 
 |*Tekton*
 |4.0.5
-|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton@sha256:f4afa62378ca746d8608142196fa8e0efade2971deeffec3b666d441c8c37fb1`
+|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton@sha256:00bfe18d198c9cf55206858ccab87e1c537fc286875d72de46248a05826b36dd`
 
 |bs_1.54.9__4.0.5
 
